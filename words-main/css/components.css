@@ -1,0 +1,133 @@
+/* Задайте свои стили для главных кнопок*/
+.mode-btn {
+    background-color: antiquewhite;
+    height: 60px;
+    width: 150px;
+    border-radius: 15px;
+}
+
+.mode-btn:first-child {
+    animation-delay: 0.1s;
+}
+
+.mode-btn:last-child {
+    animation-delay: 0.2s;
+}
+
+.mode-btn:active {
+    transform: scale(0.98);
+}
+
+.mode-btn:hover {
+    background-color: #6f18c0;
+}
+/* Остальные кнопки потом зададим ниже*/
+
+/* Результаты */
+.result-icon {
+    font-size: 4rem;
+    margin-bottom: 10px;
+}
+
+.result-title {
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+}
+
+.result-message {
+    opacity: 0.9;
+    margin-bottom: 20px;
+}
+
+.result-stats {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 15px;
+    border-radius: 10px;
+    margin: 20px 0;
+    text-align: left;
+}
+
+.result-stats div {
+    margin: 8px 0;
+    display: flex;
+    justify-content: space-between;
+}
+
+.result-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+    max-width: 300px;
+}
+
+/* Ввод */
+.input-area {
+    padding: 20px 0;
+}
+
+.circle-input {
+    position: relative;
+    width: 220px;
+    height: 220px;
+    margin: 0 auto;
+}
+
+.circle-center {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(45deg, #3b82f6, #8b5cf6);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    cursor: pointer;
+    box-shadow: 0 4px 8px rgba(59, 130, 246, 0.3);
+}
+
+.circle-center:active {
+    transform: translate(-50%, -50%) scale(0.95);
+}
+
+.circle-letter {
+    position: absolute;
+    width: 45px;
+    height: 45px;
+    background: linear-gradient(45deg, #374151, #4b5563);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    transition: all 0.2s;
+}
+
+.circle-letter:active {
+    transform: scale(0.9);
+    background: #4b5563;
+}
+
+/* Всплывающие сообщения */
+.floating-message {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(0, 0, 0, 0.85);
+    color: white;
+    padding: 12px 24px;
+    border-radius: 10px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    z-index: 1000;
+    animation: fadeOut 2s forwards;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
